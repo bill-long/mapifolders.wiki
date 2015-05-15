@@ -16,7 +16,7 @@ To check for ACL problems on one specific mailbox folder:
 
 ```
 MAPIFolders -CheckFolderACL -Mailbox:User1@contoso.com "\Top Of Information Store\Inbox"
-``
+```
 
 To check for ACL problems on every public folder:
 
