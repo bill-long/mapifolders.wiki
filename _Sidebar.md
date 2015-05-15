@@ -1,0 +1,5 @@
+* [[Using MAPIFolders]]
+ * [[Check Fix Items Operations]]
+ * [[Folder ACL Operations]]
+ * [[Folder Permissions Operations]]
+* [[Building MAPIFolders]]
