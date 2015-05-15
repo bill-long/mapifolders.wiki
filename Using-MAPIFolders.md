@@ -1,5 +1,3 @@
-# Using MAPIFolders
-
 ## Please use caution
 
 MAPIFolders is similar in functionality to the old ExFolders and PFDAVAdmin tools. Just like those tools, it is quite easy to alter permissions across tens of thousands of folders. And just like with those tools, it's a good idea to have a backup/export of your current state before you carry out an operation that will be hard to reverse.
