@@ -1,7 +1,7 @@
-**-AddFolderPermission**
+##### -AddFolderPermission
 Adds permissions for a given user to a folder.
 
-**-RemoveFolderPermission**
+##### -RemoveFolderPermission
 Removes all permissions for a given user from a folder.
 
 ##### -AddFolderPermission examples
