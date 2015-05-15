@@ -18,14 +18,14 @@ Similar to how ExFolders and PFDAVAdmin required logging for many operations, MA
 
 First, you must choose what you want to do. There are currently 6 possible operations:
 
-[-CheckFolderACL|Folder ACL Operations]
-[-FixFolderACL|Folder ACL Operations]
+[[-CheckFolderACL|Folder ACL Operations]]
+[[-FixFolderACL|Folder ACL Operations]]
 
-[-AddFolderPermission|Folder Permissions Operations]
-[-RemoveFolderPermission|Folder Permissions Operations]
+[[-AddFolderPermission|Folder Permissions Operations]]
+[[-RemoveFolderPermission|Folder Permissions Operations]]
 
-[-CheckItems|Check/Fix Items Operations]
-[-FixItems|Check/Fix Items Operations]
+[[-CheckItems|Check/Fix Items Operations]]
+[[-FixItems|Check/Fix Items Operations]]
 
 By default, MAPIFolders assumes you want to run against the public folders. If you want to point at a mailbox instead, use:
 
