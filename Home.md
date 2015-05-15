@@ -1,2 +1,2 @@
-## Using MAPIFolders
-## Building MAPIFolders
+## [[Using MAPIFolders]]
+## [[Building MAPIFolders]]
